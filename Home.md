@@ -1,4 +1,4 @@
-# Davita ServiceNow Coding Standards
+# ServiceNow Coding Standards
 These standards define the practices that developers should attempt to adhere to. The main goal of these standards is consistency, readability, and supportability.
 
 # General Scripting
