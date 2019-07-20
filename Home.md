@@ -1,3 +1,22 @@
+- [Davita ServiceNow Coding Standards](#Davita-ServiceNow-Coding-Standards)
+- [General Scripting](#General-Scripting)
+  - [Guiding Principles](#Guiding-Principles)
+  - [Variables](#Variables)
+  - [Functions](#Functions)
+  - [Other Code Block Types (if/else, for loop)](#Other-Code-Block-Types-ifelse-for-loop)
+- [Specific ServiceNow Class/Object Types](#Specific-ServiceNow-ClassObject-Types)
+  - [Script Includes](#Script-Includes)
+    - [Private Functions](#Private-Functions)
+  - [Business Rules](#Business-Rules)
+  - [UI Scripts](#UI-Scripts)
+  - [UI Pages](#UI-Pages)
+  - [UI Macros](#UI-Macros)
+  - [Catalog Items](#Catalog-Items)
+  - [Portal Widgets](#Portal-Widgets)
+  - [Notification Scripts](#Notification-Scripts)
+  - [Workflow & Runscripts](#Workflow--Runscripts)
+  - [Transform Maps](#Transform-Maps)
+
 # ServiceNow Coding Standards
 These standards define the practices that developers should attempt to adhere to. The main goal of these standards is consistency, readability, and supportability.
 
